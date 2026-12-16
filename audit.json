@@ -1,0 +1,10 @@
+{
+  "observations": 6000000,
+  "halted": 139176,
+  "same_sector": 1200000,
+  "lot_checksum": 89993943,
+  "fee_checksum": 131889362,
+  "baseline_candidates": 134677,
+  "daily_baseline_min": 1027,
+  "daily_baseline_max": 1179
+}
